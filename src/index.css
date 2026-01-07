@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Our color variables */
+
+
+:root {
+  --bg: #0A192F;
+  --text: #CCD6F6;
+  --text-secondary: #8892B0;
+  --accent: #64FFDA;
+  --card: #112240;
+}
+
+[data-theme="light"] {
+  --bg: #F8FAFC;
+  --text: #1E293B;
+  --text-secondary: #475569;
+  --accent: #0EA5E9;
+  --card: #FFFFFF;
+}
+
+
+ 
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: all 0.4s ease;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Add at the bottom of src/index.css */
+* {
+  box-sizing: border-box;
+}
+html, body {
+  height: auto !important;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
